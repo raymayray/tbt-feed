@@ -1,22 +1,95 @@
 {
-  "sample": true,
-  "updatedAt": "2026-12-01T09:00:00+09:00",
-  "posts": [
+  "updatedAt": "2026-12-25T20:00:00+09:00",
+  "items": [
     {
-      "id": "sample-1",
-      "date": "2026-11-30",
-      "title": "[샘플] 구조소식 제목이 들어가는 자리",
-      "summary": "[샘플] 인스타그램 게시물 내용을 두 줄 정도로 요약한 문장이 들어갑니다. 실제 데이터는 자동화가 매일 채웁니다.",
-      "image": "https://raymayray.github.io/tbt-feed/images/sample.jpg",
-      "instagramUrl": "https://www.instagram.com/tbt_rescue/"
+      "id": "DhUstB1ymLv",
+      "instagramUrl": "https://www.instagram.com/tbt_rescue/reel/DhUstB1ymLv/",
+      "postedAt": "2026-12-24",
+      "isVideo": true,
+      "title": "크리스마스이브, 전남 신안에서 작은 생명을 구조했습니다",
+      "cardTitle": "크리스마스이브, 신안에서 구조한 크리스",
+      "summary": "신안 바닷가를 떠돌다 2년간 줄에 묶여 살던 5kg 남짓의 작은 아이를 구조했습니다. 크리스마스이브에 구조해 이름을 '크리스'라고 지었습니다.",
+      "cover": "https://raymayray.github.io/tbt-feed/images/rescue/DhUstB1ymLv/7.jpg",
+      "frames": [
+        {
+          "image": "https://raymayray.github.io/tbt-feed/images/rescue/DhUstB1ymLv/1.jpg",
+          "text": "줄에 묶여 사는 작은 강아지 구조하러 신안에 갔습니다."
+        },
+        {
+          "image": "https://raymayray.github.io/tbt-feed/images/rescue/DhUstB1ymLv/2.jpg",
+          "text": "조용히 반겨주는 작은 묶멍이"
+        },
+        {
+          "image": "https://raymayray.github.io/tbt-feed/images/rescue/DhUstB1ymLv/3.jpg",
+          "text": "연신 꼬리를 흔듭니다"
+        },
+        {
+          "image": "https://raymayray.github.io/tbt-feed/images/rescue/DhUstB1ymLv/4.jpg",
+          "text": "켄넬에도 쏘옥 들어가는 착한 묶멍이"
+        },
+        {
+          "image": "https://raymayray.github.io/tbt-feed/images/rescue/DhUstB1ymLv/5.jpg",
+          "text": "마지막으로 신안 바닷가를 산책했습니다."
+        },
+        {
+          "image": "https://raymayray.github.io/tbt-feed/images/rescue/DhUstB1ymLv/6.jpg",
+          "text": "크리스마스 이브라서 이름 크리스 입니다."
+        },
+        {
+          "image": "https://raymayray.github.io/tbt-feed/images/rescue/DhUstB1ymLv/7.jpg",
+          "text": "크리스의 앞날을 응원해주세요🙏"
+        }
+      ],
+      "body": [
+        "몸무게가 겨우 5kg 정도인 작은 아이는 신안 바닷가를 떠돌다가 지금의 집으로 스스로 따라 들어와 그곳에서 2년간 살아왔다고 합니다.",
+        "며칠 전 빗속에 홀로 묶여 있던 아이의 모습이 저희의 뇌리에서 떠나지 않았습니다.",
+        "일주일간의 전시회로 심신이 너무 지쳐 장거리 운전을 할 엄두가 나지 않아 KTX를 타고 목포역까지 내려갔습니다. 감사하게도 @12345kkkka 께서 신안까지 이동을 도와주셨습니다.",
+        "크리스마스이브에 구조한 아이라서 이름을 '크리스'라고 지었습니다.",
+        "분홍빛 코가 매력적인 작은 남자아이입니다. 마치 가정에서 생활했던 경험이 있는 것처럼 기본적인 훈련도 잘 되어 있었습니다.",
+        "이제 크리스와 함께 병원으로 향합니다.",
+        "구조를 요청하시는 분들은 많지만, 막상 아이를 구조하고 나면 치료와 보호에 필요한 후원이 좀처럼 모이지 않아 힘이 빠질 때가 많습니다.",
+        "이미 쌓여 있는 병원비 미납금으로 병원에 또다시 송구한 마음입니다. 그럼에도 외롭게 살아가는 작은 생명을 외면할 수 없었습니다.",
+        "구조는 한 생명을 살리는 시작일 뿐입니다. 치료하고 돌보며 평생을 함께할 가족을 찾아주는 모든 과정에는 여러분의 도움이 절실히 필요합니다.",
+        "크리스에게 오늘이 고단했던 삶의 마지막 날이자 행복한 삶의 첫날이 될 수 있기를 바랍니다.",
+        "크리스마스이브에 찾아온 작은 생명, 크리스의 새로운 출발을 위해 십시일반 힘을 보태주세요.🙏"
+      ]
     },
     {
-      "id": "sample-2",
-      "date": "2026-11-28",
-      "title": "[샘플] 두 번째 구조소식",
-      "summary": "[샘플] 목록은 최신순으로 정렬되어 있습니다.",
-      "image": "https://raymayray.github.io/tbt-feed/images/sample.jpg",
-      "instagramUrl": "https://www.instagram.com/tbt_rescue/"
+      "id": "DhVMqMlyciN",
+      "instagramUrl": "https://www.instagram.com/tbt_rescue/reel/DhVMqMlyciN/",
+      "postedAt": "2026-12-24",
+      "isVideo": true,
+      "title": "이렇게 고통스러워도 해맑던 착한 로티",
+      "cardTitle": "이렇게 고통스러워도 해맑던 착한 로티",
+      "summary": "지난 9월 구조한 로티의 영상입니다. 견주는 머리를 밟아 주는 것이 놀아 주는 것이라고 했습니다.",
+      "cover": "https://raymayray.github.io/tbt-feed/images/rescue/DhVMqMlyciN/2.jpg",
+      "frames": [
+        {
+          "image": "https://raymayray.github.io/tbt-feed/images/rescue/DhVMqMlyciN/1.jpg",
+          "text": "국민청원을 알려주세요 상시계류사육금지 안충이 가득한채로 살았던 로티의집을보세요"
+        },
+        {
+          "image": "https://raymayray.github.io/tbt-feed/images/rescue/DhVMqMlyciN/2.jpg",
+          "text": "이렇게 고통스러워도 해맑던 착한 로티"
+        },
+        {
+          "image": "https://raymayray.github.io/tbt-feed/images/rescue/DhVMqMlyciN/3.jpg",
+          "text": "견주는 머리를 밟아 주는 게 놀아 주는거라고 했었어요"
+        },
+        {
+          "image": "https://raymayray.github.io/tbt-feed/images/rescue/DhVMqMlyciN/4.jpg",
+          "text": "국민청원에 동의 해주세요."
+        }
+      ],
+      "body": [
+        "지난 9월 구조한 로티의 영상입니다.",
+        "지금은 임시보호처에서 사랑받고 있지만, @tbt_imbo_lotti 로티의 지난 삶에는 생명에 최소한의 존엄성도 찾아볼 수 없었습니다.",
+        "견주는 머리를 밟아 주는 것이 놀아 주는 것이라고 했습니다.",
+        "한 생명의 고통이 아무렇지 않게 여겨지는 현실이 너무나 가슴 아픕니다.",
+        "상시계류사육금지 국민청원 마감까지 이제 얼마 남지 않았습니다. 더 많은 분께 알려지고 공유되어야 청원 성립이 가능합니다.",
+        "생명을 경시하는 사육 방식에서 벗어나, 살아 있는 모든 생명이 마땅히 존중받는 세상이 되기를 바랍니다.",
+        "더 이상 로티와 같은 아픔을 겪는 아이들이 생기지 않도록 국민청원에 동의해 주시고, 널리 널리 공유해 주세요."
+      ]
     }
   ]
 }
