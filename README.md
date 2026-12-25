@@ -45,11 +45,11 @@
 
 **데스크탑**: 한 줄에 카드 4장. 카드는 정사각형 사진이고, 사진 위에 제목을 크게 얹습니다.
 
-<img src="docs/rescue-list-desktop.jpg" width="720" alt="구조소식 목록 데스크탑">
+<img src="docs/rescue-list-desktop.jpg" width="720" alt="구조소식 목록 데스크탑"><br><sub>1280px 너비 화면을 캡처했습니다. README 폭에 맞춰 줄어 보입니다.</sub>
 
 **모바일**: 한 줄에 카드 2장.
 
-<img src="docs/rescue-list-mobile.jpg" width="300" alt="구조소식 목록 모바일">
+<img src="docs/rescue-list-mobile.jpg" width="300" alt="구조소식 목록 모바일"><br><sub>390px 너비 휴대폰 화면 캡처입니다.</sub>
 
 | 화면에서 | 파일의 어느 값 |
 |---|---|
@@ -63,7 +63,7 @@
 
 영상(릴스)에서 자막이 바뀔 때마다 장면을 캡처해 두었습니다. 그 사진들을 **위에서 아래로 쭉 이어 붙이면** 블로그 글처럼 읽힙니다.
 
-<img src="docs/rescue-detail-mobile.jpg" width="300" alt="구조소식 상세 모바일">
+<img src="docs/rescue-detail-mobile.jpg" width="300" alt="구조소식 상세 모바일"><br><sub>390px 너비 휴대폰 화면 캡처입니다.</sub>
 
 위에서 아래 순서:
 
@@ -108,9 +108,9 @@
 
 **데스크탑**: 한 줄에 4장. **모바일**: 한 줄에 2장.
 
-<img src="docs/adoption-list-desktop.jpg" width="720" alt="입양 목록 데스크탑">
+<img src="docs/adoption-list-desktop.jpg" width="720" alt="입양 목록 데스크탑"><br><sub>1280px 너비 화면을 캡처했습니다. README 폭에 맞춰 줄어 보입니다.</sub>
 
-<img src="docs/adoption-list-mobile.jpg" width="300" alt="입양 목록 모바일">
+<img src="docs/adoption-list-mobile.jpg" width="300" alt="입양 목록 모바일"><br><sub>390px 너비 휴대폰 화면 캡처입니다.</sub>
 
 | 화면에서 | 파일의 어느 값 |
 |---|---|
@@ -125,11 +125,11 @@
 
 **데스크탑**: 왼쪽에 사진, 오른쪽에 정보와 버튼
 
-<img src="docs/adoption-detail-desktop.jpg" width="720" alt="입양 상세 데스크탑">
+<img src="docs/adoption-detail-desktop.jpg" width="720" alt="입양 상세 데스크탑"><br><sub>1280px 너비 화면을 캡처했습니다. README 폭에 맞춰 줄어 보입니다.</sub>
 
 **모바일**: 사진 → 정보 → 버튼 → 긴 설명 순서로 위에서 아래로
 
-<img src="docs/adoption-detail-mobile.jpg" width="300" alt="입양 상세 모바일">
+<img src="docs/adoption-detail-mobile.jpg" width="300" alt="입양 상세 모바일"><br><sub>390px 너비 휴대폰 화면 캡처입니다.</sub>
 
 **윗부분 (처음 화면)**
 
@@ -195,5 +195,5 @@
 
 ---
 
-> 지금 들어 있는 데이터는 실제 인스타그램 게시물로 만든 테스트 데이터입니다.
+> 지금 들어 있는 데이터는 2026년 12월 인스타그램 게시물로 만든 데이터입니다 (구조소식 4개, 입양·임보 8마리).
 > 화면 캡처는 이해를 돕기 위한 예시이고, 글꼴과 색은 홈페이지 디자인 시안을 따라주세요.
