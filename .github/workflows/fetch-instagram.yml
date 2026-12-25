@@ -1,0 +1,39 @@
+name: Fetch Instagram (raw)
+
+on:
+  workflow_dispatch:
+    inputs:
+      since:
+        description: "가져올 시작 날짜 (YYYY-MM-DD)"
+        default: "2026-12-01"
+  push:
+    branches: [main]
+    paths: [".github/workflows/fetch-instagram.yml", "scripts/fetch_instagram.py"]
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Fetch posts and media
+        env:
+          IG_TOKEN_RESCUE: ${{ secrets.IG_TOKEN_RESCUE }}
+          IG_TOKEN_ADOPT: ${{ secrets.IG_TOKEN_ADOPT }}
+          SINCE: ${{ github.event.inputs.since || '2026-12-01' }}
+        run: mkdir -p raw && python3 scripts/fetch_instagram.py
+      - name: Save to the raw branch
+        run: |
+          git config user.name "tbt-feed bot"
+          git config user.email "actions@users.noreply.github.com"
+          mv raw /tmp/raw
+          git checkout --orphan raw-tmp
+          git rm -rq --cached . && git clean -fdq
+          mv /tmp/raw raw
+          git add raw
+          git commit -qm "Raw Instagram fetch since ${SINCE:-2026-12-01}"
+          git push -f origin HEAD:raw
