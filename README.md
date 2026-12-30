@@ -51,6 +51,8 @@
 
 <img src="docs/rescue-list-mobile.jpg" width="300" alt="구조소식 목록 모바일"><br><sub>390px 너비 휴대폰 화면 캡처입니다.</sub>
 
+**페이지**: 한 페이지에 12개씩 보여주고, 목록 아래 번호 버튼(‹ 1 2 ›)으로 넘깁니다. 최신 글이 1페이지 맨 앞에 옵니다.
+
 | 화면에서 | 파일의 어느 값 |
 |---|---|
 | 카드 사진 | `cover` |
@@ -111,6 +113,8 @@
 <img src="docs/adoption-list-desktop.jpg" width="720" alt="입양 목록 데스크탑"><br><sub>1280px 너비 화면을 캡처했습니다. README 폭에 맞춰 줄어 보입니다.</sub>
 
 <img src="docs/adoption-list-mobile.jpg" width="300" alt="입양 목록 모바일"><br><sub>390px 너비 휴대폰 화면 캡처입니다.</sub>
+
+**페이지**: 한 페이지에 12개씩 보여주고, 목록 아래 번호 버튼(‹ 1 2 ›)으로 넘깁니다. 최신 글이 1페이지 맨 앞에 옵니다.
 
 | 화면에서 | 파일의 어느 값 |
 |---|---|
