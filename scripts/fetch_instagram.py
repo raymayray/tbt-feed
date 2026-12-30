@@ -13,7 +13,11 @@ ACCOUNTS = {
     "tbt_rescue": ("17841450606990691", "IG_TOKEN_RESCUE"),
     "tbt_adopt": ("17841456297687342", "IG_TOKEN_ADOPT"),
 }
-SINCE = os.environ.get("SINCE", "2026-12-01")
+CFG = json.load(open("scripts/fetch_config.json")) if os.path.exists("scripts/fetch_config.json") else {}
+SINCE = CFG.get("since") or os.environ.get("SINCE", "2026-12-01")
+UNTIL = CFG.get("until")          # exclusive, YYYY-MM-DD; None = up to now
+MEDIA = CFG.get("media", "all")   # "all" | "none" (captions only) | list of shortcodes to download
+FPS = CFG.get("fps", 2)
 FIELDS = ("id,caption,media_type,media_product_type,media_url,thumbnail_url,permalink,timestamp,"
           "children{id,media_type,media_url,thumbnail_url}")
 
@@ -30,7 +34,7 @@ def download(url, path):
         f.write(r.read())
 
 
-summary = {"since": SINCE, "accounts": {}}
+summary = {"since": SINCE, "until": UNTIL, "media": MEDIA if isinstance(MEDIA, str) else len(MEDIA), "accounts": {}}
 for name, (ig_id, env) in ACCOUNTS.items():
     token = os.environ.get(env)
     info = {"posts": 0, "videos": 0, "videos_without_file": [], "error": None}
@@ -47,6 +51,8 @@ for name, (ig_id, env) in ACCOUNTS.items():
                 if p["timestamp"][:10] < SINCE:
                     stop = True
                     break
+                if UNTIL and p["timestamp"][:10] >= UNTIL:
+                    continue
                 posts.append(p)
             nxt = data.get("paging", {}).get("next")
             if stop or not nxt:
@@ -62,6 +68,12 @@ for name, (ig_id, env) in ACCOUNTS.items():
     os.makedirs(base, exist_ok=True)
     for p in posts:
         pid, d = p["id"], f"{base}/{p['id']}"
+        code = p["permalink"].rstrip("/").split("/")[-1]
+        if MEDIA == "none" or (isinstance(MEDIA, list) and code not in MEDIA):
+            for c in p.get("children", {}).get("data", []):
+                c.pop("media_url", None); c.pop("thumbnail_url", None)
+            p.pop("media_url", None); p.pop("thumbnail_url", None)
+            continue
         items = [c for c in p.get("children", {}).get("data", [])] or [p]
         n = 0
         for c in items:
@@ -75,7 +87,7 @@ for name, (ig_id, env) in ACCOUNTS.items():
                 vid = f"/tmp/{c['id']}.mp4"
                 download(c["media_url"], vid)
                 os.makedirs(f"{d}/frames", exist_ok=True)
-                subprocess.run(["ffmpeg", "-loglevel", "error", "-i", vid, "-vf", "fps=2,scale=540:-2",
+                subprocess.run(["ffmpeg", "-loglevel", "error", "-i", vid, "-vf", f"fps={FPS},scale=540:-2",
                                 "-q:v", "4", f"{d}/frames/{c['id']}_%03d.jpg"], check=True)
                 if c.get("thumbnail_url"):
                     n += 1; download(c["thumbnail_url"], f"{d}/{n}.jpg")

@@ -8,7 +8,7 @@ on:
         default: "2026-12-01"
   push:
     branches: [main]
-    paths: [".github/workflows/fetch-instagram.yml", "scripts/fetch_instagram.py"]
+    paths: [".github/workflows/fetch-instagram.yml", "scripts/fetch_instagram.py", "scripts/fetch_config.json"]
 
 permissions:
   contents: write
@@ -35,5 +35,5 @@ jobs:
           git rm -rq --cached . && git clean -fdq
           mv /tmp/raw raw
           git add raw
-          git commit -qm "Raw Instagram fetch since ${SINCE:-2026-12-01}"
+          git commit -qm "Raw Instagram fetch"
           git push -f origin HEAD:raw
