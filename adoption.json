@@ -6,6 +6,7 @@
       "instagramUrl": "https://www.instagram.com/tbt_rescue/p/DhXLPItEu5u/",
       "postedAt": "2026-12-25",
       "type": "adopt",
+      "status": null,
       "name": "콩순이",
       "headline": null,
       "story": null,
@@ -61,6 +62,7 @@
       "instagramUrl": "https://www.instagram.com/tbt_rescue/p/DhXFGcXEviR/",
       "postedAt": "2026-12-25",
       "type": "adopt",
+      "status": null,
       "name": "콩이",
       "headline": null,
       "story": "콩이는 밝고 활발하며 학습 능력이 뛰어난 아이입니다. 낯선 환경에 적응하기까지 약간의 시간이 필요하지만, 생활 규칙을 빠르게 이해하고 잘 따릅니다. 혼자서도 잘 놀지만 사람과 함께하는 것을 더욱 좋아하는 애정 많은 강아지입니다.",
@@ -134,6 +136,7 @@
       "instagramUrl": "https://www.instagram.com/tbt_rescue/p/DhQHPomkudE/",
       "postedAt": "2026-12-22",
       "type": "adopt",
+      "status": null,
       "name": "오레",
       "headline": null,
       "story": null,
@@ -189,6 +192,7 @@
       "instagramUrl": "https://www.instagram.com/tbt_rescue/p/DhPzWtSknA4/",
       "postedAt": "2026-12-22",
       "type": "adopt",
+      "status": null,
       "name": "젤로",
       "headline": null,
       "story": null,
@@ -236,6 +240,7 @@
       "instagramUrl": "https://www.instagram.com/tbt_adopt/p/DhJ44mgmNM2/",
       "postedAt": "2026-12-20",
       "type": "foster",
+      "status": null,
       "name": "페퍼",
       "headline": "페퍼의 릴레이임보처를 찾습니다🆘 24일 이후면 갈 곳이 없어요",
       "story": null,
@@ -292,6 +297,7 @@
       "instagramUrl": "https://www.instagram.com/tbt_adopt/p/Dg9quohmKC5/",
       "postedAt": "2026-12-15",
       "type": "foster",
+      "status": null,
       "name": "두부",
       "headline": "두부의 릴레이임보처를 찾습니다",
       "story": "10월10일정도 출생 추정후 구조하자마자 파보를 이겨낸 대견한 두부입니다. 아직 2키로도 안되는 두부의 임보처가 되어주세요. 연계병원에서 접종은 해주셔야합니다. 현재 1차 접종까지 완료했습니다.",
@@ -337,6 +343,7 @@
       "instagramUrl": "https://www.instagram.com/tbt_adopt/p/Dgga4VcmFl4/",
       "postedAt": "2026-12-04",
       "type": "adopt",
+      "status": null,
       "name": "치타",
       "headline": "세상에서 가장 순딩하고 손이 안가는 착한 치타의 가족을 찾아요 ❤️",
       "story": null,
@@ -388,6 +395,7 @@
       "instagramUrl": "https://www.instagram.com/tbt_adopt/p/DgZMaUEmC5H/",
       "postedAt": "2026-12-01",
       "type": "foster",
+      "status": "임보완료",
       "name": "커피",
       "headline": "장흥시보에서 구조 한 후 파보를 이겨내어 퇴원한 커피의 임보처를 찾습니다🆘",
       "story": "커피는 10월10일 출생 추정인 2달된 남아입니다. 너무 귀엽고 착한 꼬물이 커피가 구조 후 바로 파보로 입원하였고 기특하게도 파보를 이겨낸 후 퇴원하였습니다. 현재 같이 구조해온 두부와 임보처에 가있지만 퍼피 두마리를 케어하기엔 너무 벅찹니다😭 작고 귀여운 커피의 겨울을 지켜주세요🙏🏻🩷",
@@ -424,15 +432,14 @@
         "https://raymayray.github.io/tbt-feed/images/adoption/DgZMaUEmC5H/5.jpg",
         "https://raymayray.github.io/tbt-feed/images/adoption/DgZMaUEmC5H/6.jpg"
       ],
-      "flags": [
-        "캡션에 #임보완료 태그가 있음. 이미 임보처를 찾은 것으로 보이니 노출 여부 확인 필요"
-      ]
+      "flags": []
     },
     {
       "id": "DgUSVyRGGbu",
       "instagramUrl": "https://www.instagram.com/p/DgUSVyRGGbu/",
       "postedAt": "2026-11-29",
       "type": "foster",
+      "status": null,
       "name": "슈슈",
       "headline": "슈슈의 릴레이임보처를 찾습니다",
       "story": "슈슈가 임보처를 옮겼는데 가족중 한분이 알러지가 심해서 다시 임보처를 찾습니다🙏 슈슈의 사랑스러움을 느끼실분 신청해주세요🙏",
@@ -480,6 +487,7 @@
       "instagramUrl": "https://www.instagram.com/p/DgHFL6LmGNc/",
       "postedAt": "2026-11-24",
       "type": "adopt",
+      "status": null,
       "name": "잭스",
       "headline": null,
       "story": null,
@@ -542,6 +550,7 @@
       "instagramUrl": "https://www.instagram.com/p/Dfod4eMmIip/",
       "postedAt": "2026-11-12",
       "type": "adopt",
+      "status": null,
       "name": "팬지",
       "headline": null,
       "story": null,
@@ -594,6 +603,7 @@
       "instagramUrl": "https://www.instagram.com/p/Dfn8pXLmFon/",
       "postedAt": "2026-11-12",
       "type": "foster",
+      "status": null,
       "name": "청하",
       "headline": "청하의 임시보호처를 찾습니다",
       "story": "차분하고 예쁜 청하! 집생활을 했던 친구라 센터보다 집에서 더 잘 지낼 청하입니다🐶 이제 곧 추운 겨울 바람이 불텐데 청하에게 든든한 방패막이 되어주실 분 안계실까요??🥹🙏🏻 산책도 잘하는 예뿌니 청하! 집에 가쟈!!",
@@ -638,6 +648,7 @@
       "instagramUrl": "https://www.instagram.com/p/DfSEPKYmLtm/",
       "postedAt": "2026-11-03",
       "type": "adopt",
+      "status": null,
       "name": "롤리",
       "headline": null,
       "story": "세입자가 감옥에 간 바람에 강아지만 버리고 광주에서 구조되었어요. 지난 저희집에서 지내는동은 1년동안 산책한적 한번도 없고 계속 방치된 강아지에요.",
@@ -690,6 +701,7 @@
       "instagramUrl": "https://www.instagram.com/p/DfBv2_vGGAR/",
       "postedAt": "2026-10-28",
       "type": "foster",
+      "status": null,
       "name": "캐스퍼",
       "headline": "캐스퍼의 임시보호처를 찾습니다",
       "story": "이천 보호소에서 어릴적 구조된 캐스퍼는 이제 곧 2살인 베이비멈머입니다😎 활발하고 사람을 좋아하지만 처음에 낯을 몇분정도는 가리는 친구입니다! 먹는걸 좋아해서 친해지는건 전!혀! 문제 없는 사랑둥이입니다🩷 센터 생활이 더 길어지지 않도록 가족을 찾는 일에 동참 해주세요🩷",
@@ -738,6 +750,7 @@
       "instagramUrl": "https://www.instagram.com/p/DfBux8CGF-L/",
       "postedAt": "2026-10-28",
       "type": "foster",
+      "status": "임보처이동완료",
       "name": "럭키",
       "headline": "럭키의 임시보호처를 찾습니다",
       "story": "럭키는 사람을 매우매우 좋아하는 사랑이 넘치는 애교쟁이 미니진도입니다🥰 사진보다 실물이 백만배 귀여운데 사진으로는 100%담기지 않아서 아쉬울 뿐인 럭키입니다🥹 이제 곧 추운 겨울인데 따뜻하게 집에서 사랑 받을 수 있도록 많은 관심 부탁드립니다🙏🏻",
@@ -784,7 +797,6 @@
         "https://raymayray.github.io/tbt-feed/images/adoption/DfBux8CGF-L/14.jpg"
       ],
       "flags": [
-        "#임보처이동완료",
         "캡션에 성별·나이·몸무게 정보가 없습니다"
       ]
     },
@@ -793,6 +805,7 @@
       "instagramUrl": "https://www.instagram.com/p/De_NWGQGFg5/",
       "postedAt": "2026-10-27",
       "type": "foster",
+      "status": null,
       "name": "연우",
       "headline": "연우의 릴레이 임보 및 평생 가족을 찾습니다",
       "story": null,
@@ -840,6 +853,7 @@
       "instagramUrl": "https://www.instagram.com/p/DeynKpfGGq3/",
       "postedAt": "2026-10-22",
       "type": "adopt",
+      "status": "입양완료",
       "name": "오피",
       "headline": null,
       "story": null,
@@ -889,7 +903,6 @@
         "https://raymayray.github.io/tbt-feed/images/adoption/DeynKpfGGq3/9.jpg"
       ],
       "flags": [
-        "#입양완료",
         "중성화: 캡션에 \"예정\"으로 적혀 있습니다"
       ]
     },
@@ -898,6 +911,7 @@
       "instagramUrl": "https://www.instagram.com/p/DevctcZGNj7/",
       "postedAt": "2026-10-21",
       "type": "foster",
+      "status": null,
       "name": "하양이",
       "headline": "하양이의 임시보호처를 찾습니다",
       "story": "경북 산불 구조 현장에서 얼굴이 다 탄 채로 구조된 하양이입니다🥹 너무너무 착하고 예쁜 하양이가 가족을 찾을 수 있도록 집생활을 알려주실 임보자님을 찾습니다🩷 하양이는 순하고 조용한 편이며 낯을 좀 가리지만 사람을 워낙 좋아하는 사랑둥이라 금방 친해지실 수 있습니다☺️ 집생활을 안해봐서 배변이 어떨지 분리불안이 어떨지는 확인이 필요하지만 워낙 순하고 착한 강쥐라 집생활도 잘할거라 예상합니다!",
@@ -943,6 +957,7 @@
       "instagramUrl": "https://www.instagram.com/p/DeoC7vZmPhv/",
       "postedAt": "2026-10-18",
       "type": "foster",
+      "status": "출국완료",
       "name": "꼬미",
       "headline": "한달 단기임보 급구",
       "story": "11월22일 출국예정인 꼬미의 임시보호를 도와주세요🙏 똥꼬발랄 너무너무 착한 꼬미의 초간기 임보가족을 찾습니다 🍀❤️",
@@ -981,15 +996,14 @@
         "https://raymayray.github.io/tbt-feed/images/adoption/DeoC7vZmPhv/3.jpg",
         "https://raymayray.github.io/tbt-feed/images/adoption/DeoC7vZmPhv/4.jpg"
       ],
-      "flags": [
-        "#출국완료"
-      ]
+      "flags": []
     },
     {
       "id": "DbFTjvpGAIe",
       "instagramUrl": "https://www.instagram.com/p/DbFTjvpGAIe/",
       "postedAt": "2026-07-22",
       "type": "adopt",
+      "status": null,
       "name": "모과",
       "headline": "성격이 너무 좋은 모과의 평생가족을 찾습니다",
       "story": "아직도 모과와 맞는 가족을 찾지 못했습니다. 임보자님의 입원으로 센타에서 지내고 있어요.🙏",
