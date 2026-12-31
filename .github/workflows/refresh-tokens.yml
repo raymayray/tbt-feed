@@ -1,0 +1,44 @@
+name: Refresh Instagram tokens
+
+# Instagram long-lived tokens last 60 days. This refreshes both tokens once a month
+# and saves the new values back into the repository secrets.
+# Needs one extra secret: TBT_SECRETS_PAT (a fine-grained GitHub token for this repo
+# with "Secrets: Read and write"). Tokens are never printed.
+
+on:
+  schedule:
+    - cron: "17 0 1 * *"   # 1st of every month, 09:17 KST
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Refresh and save
+        env:
+          GH_TOKEN: ${{ secrets.TBT_SECRETS_PAT }}
+          IG_TOKEN_RESCUE: ${{ secrets.IG_TOKEN_RESCUE }}
+          IG_TOKEN_ADOPT: ${{ secrets.IG_TOKEN_ADOPT }}
+        run: |
+          set -euo pipefail
+          if [ -z "${GH_TOKEN:-}" ]; then
+            echo "::error::TBT_SECRETS_PAT 시크릿이 없습니다. 개인 토큰을 먼저 넣어주세요."; exit 1
+          fi
+          fail=0
+          for name in IG_TOKEN_RESCUE IG_TOKEN_ADOPT; do
+            old="${!name}"
+            resp=$(curl -s "https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token=${old}")
+            new=$(printf '%s' "$resp" | python3 -c 'import json,sys; print(json.load(sys.stdin).get("access_token",""))')
+            if [ -z "$new" ]; then
+              msg=$(printf '%s' "$resp" | python3 -c 'import json,sys; d=json.load(sys.stdin); print((d.get("error") or {}).get("message","unknown error"))')
+              echo "::error::$name 연장 실패: $msg"; fail=1; continue
+            fi
+            echo "::add-mask::$new"
+            days=$(printf '%s' "$resp" | python3 -c 'import json,sys; print(round(json.load(sys.stdin).get("expires_in",0)/86400))')
+            printf '%s' "$new" | gh secret set "$name" --repo "$GITHUB_REPOSITORY"
+            echo "$name 연장 완료: 앞으로 약 ${days}일 유효"
+          done
+          exit $fail
